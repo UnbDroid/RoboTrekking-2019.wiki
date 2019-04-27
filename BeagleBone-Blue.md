@@ -23,3 +23,8 @@ Se você agora estiver conectado ao BBB, parabéns, você está sem internet. Is
 9. Digite a senha caso seja ele peça
 10. (connmanctl>) quit
 
+## Pinagem BBB
+
+Ao longo dos projetos é necessário saber a orientação de conexão com o BBB, para isso, utilize a imagem a seguir como um guia:
+
+![Imagem massa](https://lh3.googleusercontent.com/-wTI_jB04xIQ/WYD2N_ERJhI/AAAAAAAAABs/HCrQSYHokWkYTK-x8mJHDk2p8dM7dcWPwCLcBGAs/s1600/Pinos.jpg)
